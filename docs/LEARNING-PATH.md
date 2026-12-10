@@ -1,8 +1,8 @@
-﻿# C / C++ Learning Path
+# C / C++ Learning Path
 
 Follow the sequence and keep a short explanation, working example, tests and revision summary for every topic.
 
-## Module 1 â€” C foundations
+## Module 1 — C foundations
 
 **Topics:** source files, compilation, `main`, types, operators, input/output, conditions, loops, functions and scope.
 
@@ -10,7 +10,7 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Understand:** type ranges, integer promotions, signed/unsigned behaviour, function declarations and return values.
 
-## Module 2 â€” Arrays and strings
+## Module 2 — Arrays and strings
 
 **Topics:** one- and multidimensional arrays, indexing, null-terminated strings, standard string functions and bounds.
 
@@ -18,7 +18,7 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Common defects:** off-by-one errors, missing terminators, buffer overflow and reading uninitialised data.
 
-## Module 3 â€” Pointers and functions
+## Module 3 — Pointers and functions
 
 **Topics:** addresses, dereferencing, pointer arithmetic, arrays versus pointers, pointer parameters, pointer-to-pointer and function pointers.
 
@@ -26,7 +26,7 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Understand:** object lifetime, null pointers, dangling pointers and valid pointer arithmetic.
 
-## Module 4 â€” Structures and bitwise operations
+## Module 4 — Structures and bitwise operations
 
 **Topics:** `struct`, `union`, `enum`, `typedef`, alignment/padding concepts, masks, shifts and bitwise operators.
 
@@ -34,7 +34,7 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Embedded connection:** peripheral register fields and communication-frame parsing. A software simulation is not a substitute for the target MCU reference manual.
 
-## Module 5 â€” Memory and defensive C
+## Module 5 — Memory and defensive C
 
 **Topics:** automatic/static/dynamic storage duration, `malloc`, `calloc`, `realloc`, `free`, ownership, lifetime and error paths.
 
@@ -42,7 +42,7 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Understand:** leaks, double-free, use-after-free, allocation failure and overflow in allocation-size calculations.
 
-## Module 6 â€” Data structures and algorithms
+## Module 6 — Data structures and algorithms
 
 **Topics:** singly linked list, stack, queue, circular queue, ring buffer, searching and sorting.
 
@@ -50,19 +50,19 @@ Follow the sequence and keep a short explanation, working example, tests and rev
 
 **Analyse:** time and space complexity; explain why a fixed-size ring buffer is useful for serial reception.
 
-## Module 7 â€” C++ foundations
+## Module 7 — C++ foundations
 
 **Topics:** classes, objects, access control, constructors/destructors, references, const, encapsulation, inheritance and polymorphism.
 
 **Practice:** sensor class, simple device interface and testable application logic.
 
-## Module 8 â€” Modern and resource-aware C++
+## Module 8 — Modern and resource-aware C++
 
 **Topics:** RAII, object lifetime, copy/move concepts, templates, standard library containers/algorithms and error handling.
 
 **Embedded connection:** resource ownership and deterministic allocation choices. Check compiler and target support before using language features on hardware.
 
-## Module 9 â€” Embedded programming patterns
+## Module 9 — Embedded programming patterns
 
 **Topics:** fixed-width integers, `volatile` limitations, register-mask simulations, finite-state machines, callbacks, bounded queues and protocol parsers.
 

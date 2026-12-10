@@ -1,8 +1,8 @@
-﻿# C / C++ Programming Lab
+# C / C++ Programming Lab
 
 A practical, revision-friendly programming laboratory for the C and C++ skills used in firmware, embedded systems, drivers, systems software and technical interviews.
 
-**Learning loop:** Understand â†’ write code â†’ compile with warnings â†’ test â†’ debug â†’ explain â†’ revise.
+**Learning loop:** Understand → write code → compile with warnings → test → debug → explain → revise.
 
 ## Start here
 
