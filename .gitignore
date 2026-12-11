@@ -1,4 +1,5 @@
-﻿*.o
+﻿# Compiled binaries and object files
+*.o
 *.obj
 *.exe
 *.out
@@ -6,16 +7,37 @@
 *.hex
 *.bin
 *.map
+
+# Build directories
 build/
+cmake-build-*/
 Debug/
 Release/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+build.ninja
+.ninja_deps
+.ninja_log
+
+# IDE and editor files
 .vscode/
 .idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Python generated files and environments
 __pycache__/
 .venv/
 venv/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
